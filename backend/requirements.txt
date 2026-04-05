@@ -1,0 +1,7 @@
+fastapi==0.100.0
+uvicorn[standard]==0.23.2
+supabase==2.0.3
+transformers==4.35.2
+torch
+python-dotenv==1.0.0
+pydantic==1.10.13
